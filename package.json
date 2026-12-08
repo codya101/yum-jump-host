@@ -19,6 +19,9 @@
     "package:demo": "bash ./scripts/package-demo.sh",
     "deploy": "npm run build && bash ./scripts/deploy.sh",
     "deploy:dry": "npm run build && bash ./scripts/deploy.sh --dry-run",
+    "deploy:setup": "bash ./scripts/setup-atomic-deploy.sh",
+    "rollback": "bash ./scripts/rollback.sh",
+    "releases": "bash ./scripts/rollback.sh --list",
     "release": "npm run build:game && npm run package:demo && npm run build:webgl && npm run deploy"
   },
   "dependencies": {
