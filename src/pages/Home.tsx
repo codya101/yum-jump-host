@@ -386,12 +386,12 @@ export default function Home() {
           >
             See It Again
           </a>
-          <a
-            href="/about"
+          <Link
+            to="/about"
             className="rounded-md border-2 border-yum-cream/60 px-6 py-3 font-pixel text-sm uppercase tracking-wider text-yum-cream-soft transition-colors hover:bg-yum-cream/10"
           >
             Read the Lore
-          </a>
+          </Link>
         </div>
       </section>
     </div>
