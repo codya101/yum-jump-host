@@ -22,7 +22,9 @@
     "deploy:setup": "bash ./scripts/setup-atomic-deploy.sh",
     "rollback": "bash ./scripts/rollback.sh",
     "releases": "bash ./scripts/rollback.sh --list",
-    "release": "npm run build:game && npm run package:demo && npm run build:webgl && npm run deploy"
+    "release": "npm run build:game && npm run package:demo && npm run build:webgl && npm run deploy",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -32,6 +34,9 @@
   "devDependencies": {
     "@eslint/js": "^9.17.0",
     "@tailwindcss/vite": "^4.0.0",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
     "@types/node": "^22.10.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
@@ -40,12 +45,14 @@
     "eslint-plugin-react-hooks": "^5.1.0",
     "eslint-plugin-react-refresh": "^0.4.16",
     "globals": "^15.14.0",
+    "jsdom": "^29.1.1",
     "prettier": "^3.4.0",
     "rimraf": "^6.0.1",
     "tailwindcss": "^4.0.0",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.19.0",
-    "vite": "^6.0.0"
+    "vite": "^6.0.0",
+    "vitest": "^3.2.7"
   },
   "engines": {
     "node": ">=20.0.0"

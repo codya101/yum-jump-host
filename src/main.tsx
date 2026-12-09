@@ -2,25 +2,9 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { RouterProvider, createBrowserRouter } from 'react-router-dom';
 import './index.css';
-import App from './App';
-import Home from './pages/Home';
-import About from './pages/About';
-import Play from './pages/Play';
-import NotFound from './pages/NotFound';
+import { routes } from './routes';
 
-const router = createBrowserRouter([
-  {
-    path: '/',
-    element: <App />,
-    errorElement: <NotFound />,
-    children: [
-      { index: true, element: <Home /> },
-      { path: 'about', element: <About /> },
-      { path: 'play', element: <Play /> },
-      { path: '*', element: <NotFound /> },
-    ],
-  },
-]);
+const router = createBrowserRouter(routes);
 
 const rootEl = document.getElementById('root');
 if (!rootEl) {
